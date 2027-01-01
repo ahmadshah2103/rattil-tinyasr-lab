@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+.env
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Experiment work dirs and model artifacts (kept outside the repo)
+tinyasr-work/
+work/
+*.onnx
+*.pt
+*.safetensors
+*.npz
+*.wav
+*.mp3
+
+# OS / editor
+.DS_Store
+*.swp
+*~

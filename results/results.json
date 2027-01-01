@@ -1,0 +1,434 @@
+{
+  "split": {
+    "seed": 7,
+    "train_speakers": 192,
+    "test_speakers": 192,
+    "train_recs": 741,
+    "test_recs": 756,
+    "aligned": 1497
+  },
+  "models": {
+    "tajweed-ctc": {
+      "name": "tajweed-ctc",
+      "n": 756,
+      "threshold_0.5pct": 10.206241607666016,
+      "false_alarm_correct": 0.00494874513962531,
+      "n_correct_sounds": 5658,
+      "phone_acc": 0.8592425098925947,
+      "frame_agree_tajweed": 0.3688331726133076,
+      "_thr": 10.206241607666016,
+      "planted_letter_recall_0.5": 95.81993569131832,
+      "planted_vowel_recall_0.5": 93.56913183279742,
+      "n_planted_letter": 311,
+      "n_planted_vowel": 311,
+      "n_correct_letter": 3011,
+      "n_correct_vowel": 2265,
+      "letter_thr": 8.986220359802246,
+      "vowel_thr": 7.591169357299805,
+      "false_alarm_letter": 0.49817336433078707,
+      "false_alarm_vowel": 0.4856512141280353,
+      "real": {
+        "bounce missing": {
+          "n_pos": 525,
+          "n_neg": 423,
+          "recall_0.5": 4.0,
+          "recall_5": 31.047619047619047,
+          "auc": 0.90059214229427
+        },
+        "vowel left out": {
+          "n_pos": 75,
+          "n_neg": 111,
+          "recall_0.5": 8.0,
+          "recall_5": 48.0,
+          "auc": 0.8790390390390392
+        },
+        "other vowel": {
+          "n_pos": 6,
+          "n_neg": 186,
+          "recall_0.5": 0.0,
+          "recall_5": 66.66666666666666,
+          "auc": 0.9767025089605735
+        },
+        "bounce_accuracy_0.5": 46.62447257383967,
+        "kept_bounce_specificity_0.5": 99.52718676122932
+      }
+    },
+    "shipped": {
+      "name": "tajweed-v2+decide-int7",
+      "n": 756,
+      "threshold_0.5pct": 4.401884078979492,
+      "false_alarm_correct": 0.00494874513962531,
+      "n_correct_sounds": 5658,
+      "phone_acc": 0.9672837761447145,
+      "frame_agree_tajweed": 0.3688331726133076,
+      "_thr": 4.401884078979492,
+      "planted_letter_recall_0.5": 99.03536977491962,
+      "planted_vowel_recall_0.5": 98.07073954983923,
+      "n_planted_letter": 311,
+      "n_planted_vowel": 311,
+      "n_correct_letter": 3011,
+      "n_correct_vowel": 2265,
+      "letter_thr": 4.6058149337768555,
+      "vowel_thr": 2.561406135559082,
+      "false_alarm_letter": 0.49817336433078707,
+      "false_alarm_vowel": 0.4856512141280353,
+      "real": {
+        "bounce missing": {
+          "n_pos": 525,
+          "n_neg": 423,
+          "recall_0.5": 2.857142857142857,
+          "recall_5": 20.57142857142857,
+          "auc": 0.7245119891928402
+        },
+        "vowel left out": {
+          "n_pos": 75,
+          "n_neg": 111,
+          "recall_0.5": 0.0,
+          "recall_5": 17.333333333333336,
+          "auc": 0.867867867867868
+        },
+        "other vowel": {
+          "n_pos": 6,
+          "n_neg": 186,
+          "recall_0.5": 16.666666666666664,
+          "recall_5": 100.0,
+          "auc": 0.989247311827957
+        },
+        "bounce_accuracy_0.5": 45.9915611814346,
+        "kept_bounce_specificity_0.5": 99.52718676122932
+      }
+    },
+    "tajweed-fresh": {
+      "name": "tajweed-fresh",
+      "n": 756,
+      "threshold_0.5pct": 2.531165599822998,
+      "false_alarm_correct": 0.00494874513962531,
+      "n_correct_sounds": 5658,
+      "phone_acc": 0.9943470887507067,
+      "frame_agree_tajweed": 0.3688331726133076,
+      "_thr": 2.531165599822998,
+      "planted_letter_recall_0.5": 100.0,
+      "planted_vowel_recall_0.5": 100.0,
+      "n_planted_letter": 311,
+      "n_planted_vowel": 311,
+      "n_correct_letter": 3011,
+      "n_correct_vowel": 2265,
+      "letter_thr": 2.536531925201416,
+      "vowel_thr": 2.248873233795166,
+      "false_alarm_letter": 0.49817336433078707,
+      "false_alarm_vowel": 0.4856512141280353,
+      "real": {
+        "bounce missing": {
+          "n_pos": 525,
+          "n_neg": 423,
+          "recall_0.5": 0.5714285714285714,
+          "recall_5": 3.8095238095238098,
+          "auc": 0.4562197455814477
+        },
+        "vowel left out": {
+          "n_pos": 75,
+          "n_neg": 111,
+          "recall_0.5": 0.0,
+          "recall_5": 12.0,
+          "auc": 0.6387987987987989
+        },
+        "other vowel": {
+          "n_pos": 6,
+          "n_neg": 186,
+          "recall_0.5": 0.0,
+          "recall_5": 33.33333333333333,
+          "auc": 0.4865591397849462
+        },
+        "bounce_accuracy_0.5": 44.72573839662447,
+        "kept_bounce_specificity_0.5": 99.52718676122932
+      },
+      "params": 2646664
+    },
+    "tinyasr-frozen": {
+      "name": "tinyasr-frozen",
+      "n": 756,
+      "threshold_0.5pct": 5.5117902755737305,
+      "false_alarm_correct": 0.00494874513962531,
+      "n_correct_sounds": 5658,
+      "phone_acc": 0.9819106840022611,
+      "frame_agree_tajweed": 0.3688331726133076,
+      "_thr": 5.5117902755737305,
+      "planted_letter_recall_0.5": 99.67845659163987,
+      "planted_vowel_recall_0.5": 99.67845659163987,
+      "n_planted_letter": 311,
+      "n_planted_vowel": 311,
+      "n_correct_letter": 3011,
+      "n_correct_vowel": 2265,
+      "letter_thr": 6.8614654541015625,
+      "vowel_thr": 4.568279266357422,
+      "false_alarm_letter": 0.49817336433078707,
+      "false_alarm_vowel": 0.4856512141280353,
+      "real": {
+        "bounce missing": {
+          "n_pos": 525,
+          "n_neg": 423,
+          "recall_0.5": 3.0476190476190474,
+          "recall_5": 9.142857142857142,
+          "auc": 0.49716987504221544
+        },
+        "vowel left out": {
+          "n_pos": 75,
+          "n_neg": 111,
+          "recall_0.5": 1.3333333333333335,
+          "recall_5": 8.0,
+          "auc": 0.5454654654654655
+        },
+        "other vowel": {
+          "n_pos": 6,
+          "n_neg": 186,
+          "recall_0.5": 0.0,
+          "recall_5": 16.666666666666664,
+          "auc": 0.5958781362007168
+        },
+        "bounce_accuracy_0.5": 46.097046413502106,
+        "kept_bounce_specificity_0.5": 99.52718676122932
+      },
+      "params": 2646664
+    },
+    "tinyasr-adapted": {
+      "name": "tinyasr-adapted",
+      "n": 756,
+      "threshold_0.5pct": 6.882906436920166,
+      "false_alarm_correct": 0.00494874513962531,
+      "n_correct_sounds": 5658,
+      "phone_acc": 0.982687959299039,
+      "frame_agree_tajweed": 0.3688331726133076,
+      "_thr": 6.882906436920166,
+      "planted_letter_recall_0.5": 99.67845659163987,
+      "planted_vowel_recall_0.5": 99.35691318327974,
+      "n_planted_letter": 311,
+      "n_planted_vowel": 311,
+      "n_correct_letter": 3011,
+      "n_correct_vowel": 2265,
+      "letter_thr": 9.013208389282227,
+      "vowel_thr": 4.955178260803223,
+      "false_alarm_letter": 0.49817336433078707,
+      "false_alarm_vowel": 0.4856512141280353,
+      "real": {
+        "bounce missing": {
+          "n_pos": 525,
+          "n_neg": 423,
+          "recall_0.5": 2.4761904761904763,
+          "recall_5": 10.285714285714285,
+          "auc": 0.5094495103005742
+        },
+        "vowel left out": {
+          "n_pos": 75,
+          "n_neg": 111,
+          "recall_0.5": 0.0,
+          "recall_5": 8.0,
+          "auc": 0.5642042042042043
+        },
+        "other vowel": {
+          "n_pos": 6,
+          "n_neg": 186,
+          "recall_0.5": 0.0,
+          "recall_5": 16.666666666666664,
+          "auc": 0.507168458781362
+        },
+        "bounce_accuracy_0.5": 45.78059071729958,
+        "kept_bounce_specificity_0.5": 99.52718676122932
+      },
+      "params": 2646664
+    },
+    "quran-tiny-frozen": {
+      "name": "quran-tiny-frozen",
+      "n": 756,
+      "threshold_0.5pct": 7.419963359832764,
+      "false_alarm_correct": 0.00494874513962531,
+      "n_correct_sounds": 5658,
+      "phone_acc": 0.9748445449406444,
+      "frame_agree_tajweed": 0.3688331726133076,
+      "_thr": 7.419963359832764,
+      "planted_letter_recall_0.5": 99.67845659163987,
+      "planted_vowel_recall_0.5": 99.03536977491962,
+      "n_planted_letter": 311,
+      "n_planted_vowel": 311,
+      "n_correct_letter": 3011,
+      "n_correct_vowel": 2265,
+      "letter_thr": 8.108939170837402,
+      "vowel_thr": 4.247118949890137,
+      "false_alarm_letter": 0.49817336433078707,
+      "false_alarm_vowel": 0.4856512141280353,
+      "real": {
+        "bounce missing": {
+          "n_pos": 525,
+          "n_neg": 423,
+          "recall_0.5": 0.0,
+          "recall_5": 6.095238095238095,
+          "auc": 0.5202926939097152
+        },
+        "vowel left out": {
+          "n_pos": 75,
+          "n_neg": 111,
+          "recall_0.5": 0.0,
+          "recall_5": 5.333333333333334,
+          "auc": 0.4463663663663663
+        },
+        "other vowel": {
+          "n_pos": 6,
+          "n_neg": 186,
+          "recall_0.5": 0.0,
+          "recall_5": 0.0,
+          "auc": 0.6433691756272403
+        },
+        "bounce_accuracy_0.5": 44.40928270042194,
+        "kept_bounce_specificity_0.5": 99.52718676122932
+      },
+      "params": 2646664
+    },
+    "fusion": {
+      "name": "fusion",
+      "n": 756,
+      "threshold_0.5pct": 3.79185152053833,
+      "false_alarm_correct": 0.00494874513962531,
+      "n_correct_sounds": 5658,
+      "phone_acc": 0.9939937817976258,
+      "frame_agree_tajweed": 0.3688331726133076,
+      "_thr": 3.79185152053833,
+      "planted_letter_recall_0.5": 100.0,
+      "planted_vowel_recall_0.5": 100.0,
+      "n_planted_letter": 311,
+      "n_planted_vowel": 311,
+      "n_correct_letter": 3011,
+      "n_correct_vowel": 2265,
+      "letter_thr": 3.79185152053833,
+      "vowel_thr": 3.3212690353393555,
+      "false_alarm_letter": 0.49817336433078707,
+      "false_alarm_vowel": 0.4856512141280353,
+      "real": {
+        "bounce missing": {
+          "n_pos": 525,
+          "n_neg": 423,
+          "recall_0.5": 1.3333333333333335,
+          "recall_5": 10.285714285714285,
+          "auc": 0.5842125408082856
+        },
+        "vowel left out": {
+          "n_pos": 75,
+          "n_neg": 111,
+          "recall_0.5": 0.0,
+          "recall_5": 18.666666666666668,
+          "auc": 0.7209609609609609
+        },
+        "other vowel": {
+          "n_pos": 6,
+          "n_neg": 186,
+          "recall_0.5": 0.0,
+          "recall_5": 0.0,
+          "auc": 0.6003584229390682
+        },
+        "bounce_accuracy_0.5": 45.14767932489451,
+        "kept_bounce_specificity_0.5": 99.52718676122932
+      },
+      "params": 2665096
+    }
+  },
+  "adapt": {
+    "steps": 6334,
+    "final_loss": 0.5293615266680718,
+    "minutes": 17.979611106713612
+  },
+  "systems": {
+    "tajweed-v2": {
+      "disk_mb": 23.67654,
+      "rss_delta_mb": 0.0,
+      "full": {
+        "rtf": 0.012333063805227893,
+        "ms_per_s": 12.333063805227894,
+        "audio_s": 37.981812500000004,
+        "wall_s": 0.4684321170007024
+      },
+      "chunk_160": {
+        "chunk_ms": 160.0,
+        "median_ms": 9.043268500136037,
+        "p90_ms": 9.124424799665576,
+        "n": 232
+      },
+      "chunk_320": {
+        "chunk_ms": 320.0,
+        "median_ms": 10.52122200053418,
+        "p90_ms": 10.615517099813587,
+        "n": 112
+      }
+    },
+    "decide-int7": {
+      "disk_mb": 2.761396,
+      "rss_delta_mb": 0.328125,
+      "ms_per_8_sounds": 0.4467037600079493
+    },
+    "tinyasr-ar-fp32": {
+      "disk_mb": 243.784616,
+      "runtime_int4_mb": 31.28818,
+      "rss_delta_mb": 19.171875,
+      "full": {
+        "rtf": 0.02941178086222722,
+        "ms_per_s": 29.411780862227218,
+        "audio_s": 37.981812500000004,
+        "wall_s": 1.1171127460002026
+      },
+      "chunk_160": {
+        "chunk_ms": 160.0,
+        "median_ms": 37.44773799962786,
+        "p90_ms": 39.09219309989567,
+        "n": 232
+      },
+      "chunk_320": {
+        "chunk_ms": 320.0,
+        "median_ms": 42.922733999603224,
+        "p90_ms": 43.67991709968919,
+        "n": 112
+      }
+    },
+    "tinyasr-ar-fp32-stream32": {
+      "full": {
+        "rtf": 0.03231668146432594,
+        "ms_per_s": 32.31668146432594,
+        "audio_s": 37.981812500000004,
+        "wall_s": 1.2274461360002533
+      },
+      "chunk_160": {
+        "chunk_ms": 160.0,
+        "median_ms": 37.24604299986822,
+        "p90_ms": 38.24718389996633,
+        "n": 232
+      },
+      "chunk_320": {
+        "chunk_ms": 320.0,
+        "median_ms": 42.64612700035286,
+        "p90_ms": 43.25768080070702,
+        "n": 112
+      }
+    },
+    "quran-asr-tiny-fp32": {
+      "disk_mb": 65.810418,
+      "int8_mb": 18.850806,
+      "rss_delta_mb": 91.7109375,
+      "full": {
+        "rtf": 0.00719067801201248,
+        "ms_per_s": 7.19067801201248,
+        "audio_s": 37.981812500000004,
+        "wall_s": 0.2731149840001308
+      },
+      "chunk_160": {
+        "chunk_ms": 160.0,
+        "median_ms": 6.084674500016263,
+        "p90_ms": 6.185340899901348,
+        "n": 232
+      },
+      "chunk_320": {
+        "chunk_ms": 320.0,
+        "median_ms": 7.369422499778011,
+        "p90_ms": 7.4557892005032045,
+        "n": 112
+      }
+    },
+    "peak_rss_mb": 5167.5234375
+  },
+  "wall_min": 30.865172990163167
+}
